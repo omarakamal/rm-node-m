@@ -1,0 +1,20 @@
+{
+  "name": "rm-node-m",
+  "version": "1.0.2",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "npm",
+    "npm remover",
+    "rm node_modules",
+    "delete",
+    "node_modules"
+  ],
+  "author": "",
+  "bin": {
+    "del_nodem": "bin/index.js"
+  },
+  "license": "MIT"
+}
